@@ -14,3 +14,6 @@ chromadb
 pypdf
 tiktoken
 alembic
+celery
+redis
+flower
